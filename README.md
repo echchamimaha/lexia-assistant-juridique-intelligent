@@ -8,7 +8,7 @@ Accessing legal advice and guidance can be complex, time-consuming, and costly, 
 
 ## Features
 
-- **User-Friendly Interface:** Simple and intuitive interface for submitting legal queries.
+- **User-Friendly Interface:** Simple and intuitive interface for submitting legal queries. 
 - **RAG Technology:** Harnesses RAG technology for personalized legal advice.
 - **LLAMAindex and Ollama Integration:** Conducts comprehensive legal research and analysis.
 - **Real-Time Interaction:** Allows users to clarify doubts and ask follow-up questions.
