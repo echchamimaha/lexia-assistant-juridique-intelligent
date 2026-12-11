@@ -49,3 +49,5 @@ To run the application locally:
 Contributions are welcome! Feel free to open issues or submit pull requests.
 
 "# lexia-assistant-juridique-intelligent" 
+for any question contacte : echchamimaha2@gmail.com
+
